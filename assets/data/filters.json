@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "schema": "vinyl-filters-v1",
+    "generated_at": "2026-03-05",
+    "language": "ru",
+    "source": "derived from catalog.json"
+  },
+  "facets": [
+    {
+      "id": "artist",
+      "title": "Исполнитель",
+      "field": "artist",
+      "type": "enum",
+      "options": [
+        "AC/DC",
+        "Ace Frehley’s Comet",
+        "Bon Jovi",
+        "Boston",
+        "Def Leppard",
+        "Dio",
+        "Elvis Presley",
+        "Europe",
+        "Foreigner",
+        "Gary Moore",
+        "Iron Maiden",
+        "John Lennon",
+        "King Diamond",
+        "Manowar",
+        "Meat Loaf",
+        "Metallica",
+        "Precious Stones",
+        "Queen",
+        "Rush",
+        "Saxon",
+        "Scorpions",
+        "The Beatles",
+        "The Rolling Stones",
+        "TNT",
+        "Twisted Sister",
+        "W.A.S.P.",
+        "White Lion",
+        "Whitesnake",
+        "Y&T",
+        "Yngwie Malmsteen's Rising Force"
+      ]
+    },
+    {
+      "id": "type",
+      "title": "Тип релиза",
+      "field": "type",
+      "type": "enum",
+      "options": [
+        {
+          "value": "album",
+          "label": "Альбом (LP)"
+        },
+        {
+          "value": "single",
+          "label": "Сингл"
+        },
+        {
+          "value": "maxi",
+          "label": "Макси-сингл"
+        },
+        {
+          "value": "ep",
+          "label": "EP"
+        },
+        {
+          "value": "live",
+          "label": "Live"
+        },
+        {
+          "value": "compilation",
+          "label": "Сборник"
+        },
+        {
+          "value": "other",
+          "label": "Другое"
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "title": "Формат",
+      "field": "format",
+      "type": "enum",
+      "options": [
+        "LP",
+        "LP, Stereo, 33⅓ RPM",
+        "12\" Single (Maxi), 45 RPM, Stereo",
+        "12\" EP/Single, 45 RPM, Stereo",
+        "Single, 45 RPM, Stereo",
+        "LP, 33⅓ RPM, Stereo",
+        "12\" Maxi",
+        "LP/Single?",
+        "12\"",
+        "12\" EP",
+        "Picture Disc/LP (уточнить)",
+        "2×LP",
+        "LP, 33⅓ RPM, Stereo (DMM)",
+        "12\" Maxi (уточнить)",
+        "LP (уточнить)",
+        "12\" Maxi (Extended “Cheeky” Mix)",
+        "Maxi (уточнить)",
+        "LP/compilation? (уточнить)",
+        "LP/single? (уточнить)",
+        "12\" Single",
+        "7\"/12\" (уточнить)"
+      ]
+    },
+    {
+      "id": "label",
+      "title": "Лейбл",
+      "field": "label",
+      "type": "enum",
+      "options": [
+        "Atlantic",
+        "Megaforce Worldwide / Atlantic",
+        "Mercury",
+        "Epic",
+        "Bludgeon Riffola / Phonogram Ltd.",
+        "Vertigo / PolyGram",
+        "RCA Victor",
+        "Virgin",
+        "EMI",
+        "Roadrunner",
+        "Music for Nations",
+        "ATCO",
+        "Carrere",
+        "Fame / Harvest / EMI Electrola",
+        "Harvest / EMI",
+        "EMI / Harvest",
+        "Harvest",
+        "Apple",
+        "EMI / Odeon",
+        "Parlophone",
+        "Rolling Stones Records",
+        "EMI Electrola",
+        "Rolling Stones Records / EMI",
+        "CBS",
+        "London",
+        "Decca",
+        "Decca / EMI",
+        "Vertigo/Phonogram",
+        "Phonogram",
+        "Capitol / EMI",
+        "A&M",
+        "Polydor"
+      ]
+    },
+    {
+      "id": "country",
+      "title": "Страна/пресс",
+      "field": "pressing_country",
+      "type": "enum",
+      "options": [
+        "Germany",
+        "Europe (Manufactured in Germany)",
+        "Netherlands",
+        "Made in Holland",
+        "Holland",
+        "UK",
+        "Europe (likely Holland printed)",
+        "France",
+        "Gt. Britain",
+        "Europe",
+        "USA",
+        "West Germany"
+      ]
+    },
+    {
+      "id": "year",
+      "title": "Год",
+      "field": "year",
+      "type": "range",
+      "min": 1971,
+      "max": 1988,
+      "values": [
+        1971,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988
+      ]
+    },
+    {
+      "id": "genre",
+      "title": "Жанр",
+      "field": "genres",
+      "type": "multi-enum",
+      "options": [
+        "хард‑рок",
+        "блюз‑рок",
+        "хэви‑метал",
+        "арена‑рок",
+        "классический рок",
+        "мелодичный хард‑рок",
+        "глэм‑метал",
+        "рок‑н‑ролл",
+        "поп",
+        "кантри (ретроспектива)",
+        "AOR",
+        "хэви‑рок",
+        "хэви‑метал (NWOBHM)",
+        "рок",
+        "поп‑рок",
+        "хоррор‑метал",
+        "эпический хэви‑",
+        "пауэр‑метал",
+        "хэви‑",
+        "трэш‑метал",
+        "прог‑рок",
+        "глэм‑рок",
+        "классический рок (live)",
+        "рок (live)",
+        "прогрессив‑рок",
+        "хэви‑метал (live)",
+        "рок‑баллады",
+        "хард‑рок (сборник)",
+        "сборник",
+        "хиты",
+        "психоделический рок",
+        "поп‑рок (эклектика)",
+        "фанк‑рок",
+        "рок (maxi)",
+        "R&B (single",
+        "maxi)",
+        "ранний рок‑н‑ролл",
+        "R&B",
+        "сборник хитов",
+        "психоделический рок (сборник)",
+        "рок (live",
+        "компиляция)",
+        "ауттейки",
+        "сборник концертных записей)",
+        "хард‑рок (single",
+        "мелодичный хард‑рок (single)",
+        "неоклассический хэви‑метал"
+      ]
+    }
+  ],
+  "ui_defaults": {
+    "facet_order": [
+      "artist",
+      "genre",
+      "type",
+      "format",
+      "label",
+      "country",
+      "year"
+    ],
+    "sort_options": [
+      {
+        "value": "artist_asc",
+        "label": "Исполнитель (A→Я)"
+      },
+      {
+        "value": "year_asc",
+        "label": "Год (старые→новые)"
+      },
+      {
+        "value": "year_desc",
+        "label": "Год (новые→старые)"
+      },
+      {
+        "value": "title_asc",
+        "label": "Название (A→Я)"
+      }
+    ],
+    "default_sort": "artist_asc"
+  }
+}

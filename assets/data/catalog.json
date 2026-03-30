@@ -1,0 +1,1094 @@
+{
+  "meta": {
+    "schema": "vinyl-catalog-v1",
+    "source": "vinyl_catalog_cards_with_descriptions.docx",
+    "generated_at": "2026-03-05",
+    "language": "ru",
+    "notes": "Поля с null означают, что в исходной карточке значение отсутствует.",
+    "images_path_pattern": "img/<artist>/<title>/<1..5>.jpeg",
+    "images_count_default": 5,
+    "images_ext_default": "jpeg"
+  },
+  "artists": [
+        {
+          "id": "ac-dc-blow-up-your-video-781-828-1-uk-wx-144-france-we-381",
+          "title": "Blow Up Your Video",
+          "artist": "AC/DC",
+          "format": "LP",
+          "year": 1988,
+          "year_raw": "1988",
+          "label": "Atlantic",
+          "catno": "781 828-1 (UK: WX 144; France: WE 381)",
+          "pressing_country": "Germany",
+          "notes": "Barcode: 0 75678 18281 5",
+          "description": "Жанр: хард‑рок. *Blow Up Your Video* (1988) — 11‑й студийный альбом AC/DC: возвращение к «большому» риффовому звучанию после середины 80‑х. На виниле это типичный поздний AC/DC: плотные гитары, прямой драйв и материал, рассчитанный на стадионы.",
+          "genres": [
+            "хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/AC - DC/Blow Up Your Video/1.jpeg",
+            "img/AC - DC/Blow Up Your Video/2.jpeg",
+            "img/AC - DC/Blow Up Your Video/3.jpeg",
+            "img/AC - DC/Blow Up Your Video/4.jpeg",
+            "img/AC - DC/Blow Up Your Video/5.jpeg"
+          ]
+   
+    },
+    {
+      "id": "ace-frehley-s-comet",
+      "name": "Ace Frehley’s Comet",
+      "description": "Американский хард‑рок/хэви‑метал проект гитариста Эйса Фрейли (экс‑KISS). Музыка ближе к мелодичному хард‑року 80‑х с яркими гитарными соло.",
+      "releases": [
+        {
+          "id": "ace-frehley-s-comet-frehley-s-comet-781-749-1-france-we-381",
+          "title": "Frehley’s Comet",
+          "artist": "Ace Frehley’s Comet",
+          "format": "LP, Stereo, 33⅓ RPM",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Megaforce Worldwide / Atlantic",
+          "catno": "781 749-1 (France: WE 381)",
+          "pressing_country": "Europe (Manufactured in Germany)",
+          "notes": "Barcode: 075678174919",
+          "description": "Жанр: хард‑рок / хэви‑метал. Дебютный альбом проекта Эйса Фрейли (1987) после ухода из KISS. Крепкий мелодичный хард‑рок 80‑х с акцентом на соло‑гитару; на виниле хорошо слышна «гитарная» продакшн‑эстетика эпохи.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Ace Frehley’s Comet/Frehley’s Comet/1.jpeg",
+            "img/Ace Frehley’s Comet/Frehley’s Comet/2.jpeg",
+            "img/Ace Frehley’s Comet/Frehley’s Comet/3.jpeg",
+            "img/Ace Frehley’s Comet/Frehley’s Comet/4.jpeg",
+            "img/Ace Frehley’s Comet/Frehley’s Comet/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bon-jovi",
+      "name": "Bon Jovi",
+      "description": "Американская рок‑группа из Нью‑Джерси (с 1983). Стиль: хард‑рок/глэм‑метал и стадионный рок с сильными припевами и балладной стороной.",
+      "releases": [
+        {
+          "id": "bon-jovi-livin-on-a-prayer-888-118-1",
+          "title": "Livin' on a Prayer",
+          "artist": "Bon Jovi",
+          "format": "12\" Single (Maxi), 45 RPM, Stereo",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "Mercury",
+          "catno": "888 118-1",
+          "pressing_country": "Netherlands",
+          "notes": "Barcode: 0 42288 81181 7",
+          "description": "Жанр: хард‑рок / арена‑рок. Maxi‑сингл одного из главных хитов Bon Jovi (1986) с альбома *Slippery When Wet*. Коллекционный формат: обычно включает радиоверсию/расширенные миксы и дополнительные треки.",
+          "genres": [
+            "хард‑рок",
+            "арена‑рок"
+          ],
+          "type": "maxi",
+          "images": [
+            "img/Bon Jovi/1/1.jpeg",
+            "img/Bon Jovi/1/2.jpeg",
+            "img/Bon Jovi/1/3.jpeg",
+            "img/Bon Jovi/1/4.jpeg",
+            "img/Bon Jovi/1/5.jpeg"
+          ]
+        },
+        {
+          "id": "bon-jovi-never-say-goodbye-888-806-1",
+          "title": "Never Say Goodbye",
+          "artist": "Bon Jovi",
+          "format": "12\" EP/Single, 45 RPM, Stereo",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "Mercury",
+          "catno": "888 806-1",
+          "pressing_country": "Made in Holland",
+          "notes": "Recorded live in Japan 1985; Produced by Bruce Fairbairn; Mixed by Dave Thoener.",
+          "description": "Жанр: хард‑рок / арена‑рок. По данным карточки это концертный EP/сингл (Япония, 1985): живые версии в период прорыва группы. Если нужен точный статус релиза в дискографии Bon Jovi (официальная серия/издание), это лучше уточнить по обложке и каталожному номеру.",
+          "genres": [
+            "хард‑рок",
+            "арена‑рок"
+          ],
+          "type": "live",
+          "images": [
+            "img/Bon Jovi/Never Say Goodbye/1.jpeg",
+            "img/Bon Jovi/Never Say Goodbye/2.jpeg",
+            "img/Bon Jovi/Never Say Goodbye/3.jpeg",
+            "img/Bon Jovi/Never Say Goodbye/4.jpeg",
+            "img/Bon Jovi/Never Say Goodbye/5.jpeg"
+          ]
+        },
+        {
+          "id": "bon-jovi-livin-on-a-prayer-you-give-love-a-bad-name",
+          "title": "Livin' on a Prayer / You Give Love a Bad Name",
+          "artist": "Bon Jovi",
+          "format": null,
+          "year": null,
+          "year_raw": null,
+          "label": null,
+          "catno": null,
+          "pressing_country": null,
+          "notes": null,
+          "description": "Жанр: хард‑рок / арена‑рок. Релиз требует уточнения (в карточке нет года/лейбла/каталожного номера): вероятно, сингл/макси с двумя ключевыми хитами эпохи *Slippery When Wet*. Для точного описания нужен минимум один параметр (год или catno).",
+          "genres": [
+            "хард‑рок",
+            "арена‑рок"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "format",
+            "year_raw",
+            "label",
+            "catno",
+            "pressing_country"
+          ],
+          "type": "other",
+          "images": [
+            "img/Bon Jovi/2/1.jpeg",
+            "img/Bon Jovi/2/2.jpeg",
+            "img/Bon Jovi/2/3.jpeg",
+            "img/Bon Jovi/2/4.jpeg",
+            "img/Bon Jovi/2/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boston",
+      "name": "Boston",
+      "description": "Американская рок‑группа из Массачусетса (середина 70‑х). Стиль: мелодичный классический/арена‑рок с многослойными гитарами и чистым продакшеном.",
+      "releases": [
+        {
+          "id": "boston-32038-cb-231",
+          "title": "(не названо)",
+          "artist": "Boston",
+          "format": "LP",
+          "year": null,
+          "year_raw": null,
+          "label": "Epic",
+          "catno": "32038 (CB 231)",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: классический рок / арена‑рок. По лейблу Epic и каталожному номеру это выглядит как один из релизов Boston, но название в карточке не указано. Для корректного описания альбома (какой по счёту, треки, контекст) нужно уточнить точное название по обложке/лейблу.",
+          "genres": [
+            "классический рок",
+            "арена‑рок"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw"
+          ],
+          "type": "album",
+          "images": [
+            "img/Boston/(не названо)/1.jpeg",
+            "img/Boston/(не названо)/2.jpeg",
+            "img/Boston/(не названо)/3.jpeg",
+            "img/Boston/(не названо)/4.jpeg",
+            "img/Boston/(не названо)/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "def-leppard",
+      "name": "Def Leppard",
+      "description": "Британская группа из Шеффилда. Начинали в NWOBHM, в середине 80‑х стали одним из ключевых коллективов мелодичного хард‑рока/глэм‑метала.",
+      "releases": [
+        {
+          "id": "def-leppard-pour-some-sugar-on-me-lepx-2",
+          "title": "Pour Some Sugar On Me",
+          "artist": "Def Leppard",
+          "format": "Single, 45 RPM, Stereo",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Bludgeon Riffola / Phonogram Ltd.",
+          "catno": "LEPX 2",
+          "pressing_country": "UK",
+          "notes": "A: Produced by Robert John “Mutt” Lange; B: Produced by Def Leppard; Engineered by Ronald Prent.",
+          "description": "Жанр: мелодичный хард‑рок / глэм‑метал. Хитовый сингл 1987 года с альбома *Hysteria* — ключевой релиз эпохи «стадионного» саунда Def Leppard. Формат 45 RPM обычно ценят за динамику и «плотность» ударных/гитар.",
+          "genres": [
+            "мелодичный хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "single",
+          "images": [
+            "img/Def Leppard/Pour Some Sugar On Me/1.jpeg",
+            "img/Def Leppard/Pour Some Sugar On Me/2.jpeg",
+            "img/Def Leppard/Pour Some Sugar On Me/3.jpeg",
+            "img/Def Leppard/Pour Some Sugar On Me/4.jpeg",
+            "img/Def Leppard/Pour Some Sugar On Me/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dio",
+      "name": "Dio",
+      "description": "Проект вокалиста Ронни Джеймса Дио. Стиль: классический хэви‑метал с эпической подачей, «фэнтези»‑лирикой и мощным вокалом.",
+      "releases": [
+        {
+          "id": "dio-intermission-830-949-1",
+          "title": "Intermission",
+          "artist": "Dio",
+          "format": "LP",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "Vertigo / PolyGram",
+          "catno": "830 949-1",
+          "pressing_country": "Netherlands",
+          "notes": null,
+          "description": "Жанр: хэви‑метал. *Intermission* (1986) — мини‑альбом/переходный релиз Dio: часть материала концертная, часть студийная (в разных изданиях). Хорош как «срез» группы середины 80‑х, с фирменным мощным вокалом и тяжёлым саундом.",
+          "genres": [
+            "хэви‑метал"
+          ],
+          "type": "live",
+          "images": [
+            "img/Dio/Intermission/1.jpeg",
+            "img/Dio/Intermission/2.jpeg",
+            "img/Dio/Intermission/3.jpeg",
+            "img/Dio/Intermission/4.jpeg",
+            "img/Dio/Intermission/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elvis-presley",
+      "name": "Elvis Presley",
+      "description": "Элвис Пресли — ключевая фигура рок‑н‑ролла и поп‑музыки XX века (США). Винилы часто выходили как сборники/ретроспективы, показывающие разные этапы карьеры.",
+      "releases": [
+        {
+          "id": "elvis-presley-a-portrait-in-music-crs-558",
+          "title": "A Portrait in Music",
+          "artist": "Elvis Presley",
+          "format": "LP",
+          "year": null,
+          "year_raw": null,
+          "label": "RCA Victor",
+          "catno": "CRS-558",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: рок‑н‑ролл / поп / кантри (ретроспектива). Судя по названию, это компиляция/сборник, показывающий разные периоды Элвиса. Чтобы точно сказать состав треков и концепцию издания, нужно сверить трек‑лист конкретного прессинга (RCA Victor, CRS‑558).",
+          "genres": [
+            "рок‑н‑ролл",
+            "поп",
+            "кантри (ретроспектива)"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw"
+          ],
+          "type": "compilation",
+          "images": [
+            "img/Elvis Presley/A Portrait in Music/1.jpeg",
+            "img/Elvis Presley/A Portrait in Music/2.jpeg",
+            "img/Elvis Presley/A Portrait in Music/3.jpeg",
+            "img/Elvis Presley/A Portrait in Music/4.jpeg",
+            "img/Elvis Presley/A Portrait in Music/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "Europe",
+      "description": "Шведская рок‑группа (Стокгольм). Стиль: мелодичный хард‑рок/глэм‑метал 80‑х, хитовые припевы, клавишные и гитарные ходы.",
+      "releases": [
+        {
+          "id": "europe-europe-epc-26385",
+          "title": "Europe",
+          "artist": "Europe",
+          "format": "LP, 33⅓ RPM, Stereo",
+          "year": 1983,
+          "year_raw": "1983",
+          "label": "Epic",
+          "catno": "EPC 26385",
+          "pressing_country": "Made in Holland",
+          "notes": "Side 2 tracks per label (указано в исходном тексте).",
+          "description": "Жанр: мелодичный хард‑рок. Maxi‑сингл *Rock the Night* (1986) обычно связан с эпохой альбома *The Final Countdown* и содержит несколько треков/версий. Формат 12\" хорошо подходит для клубных/расширенных версий и «бонусов».",
+          "genres": [
+            "мелодичный хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Europe/Europe/1.jpeg",
+            "img/Europe/Europe/2.jpeg",
+            "img/Europe/Europe/3.jpeg",
+            "img/Europe/Europe/4.jpeg",
+            "img/Europe/Europe/5.jpeg"
+          ]
+        },
+        {
+          "id": "europe-rock-the-night-4-tracks-maxi-650-197-6",
+          "title": "Rock The Night (4 tracks Maxi)",
+          "artist": "Europe",
+          "format": "12\" Maxi",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "Epic",
+          "catno": "650 197 6",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: мелодичный хард‑рок. Maxi‑сингл *Rock the Night* (1986) обычно связан с эпохой альбома *The Final Countdown* и содержит несколько треков/версий. Формат 12\" хорошо подходит для клубных/расширенных версий и «бонусов».",
+          "genres": [
+            "мелодичный хард‑рок"
+          ],
+          "type": "maxi",
+          "images": [
+            "img/Europe/Rock The Night (4 tracks Maxi)/1.jpeg",
+            "img/Europe/Rock The Night (4 tracks Maxi)/2.jpeg",
+            "img/Europe/Rock The Night (4 tracks Maxi)/3.jpeg",
+            "img/Europe/Rock The Night (4 tracks Maxi)/4.jpeg",
+            "img/Europe/Rock The Night (4 tracks Maxi)/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foreigner",
+      "name": "Foreigner",
+      "description": "Англо‑американская группа, одна из больших имён арена‑рока конца 70‑х/80‑х. Стиль: мелодичный хард‑рок и AOR с сильными балладами.",
+      "releases": [
+        {
+          "id": "foreigner-inside-information-781-808-1",
+          "title": "Inside Information",
+          "artist": "Foreigner",
+          "format": "LP, 33⅓ RPM, Stereo",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Atlantic",
+          "catno": "781 808-1",
+          "pressing_country": "Germany",
+          "notes": "WX 143; GEMA/BIEM; Produced by Mick Jones; Co-produced by Frank Filipetti.",
+          "description": "Жанр: AOR / арена‑рок / хард‑рок. *Inside Information* (1987) — 6‑й студийный альбом Foreigner: гладкий, радиоформатный звук конца 80‑х и сильные баллады. Хороший пример позднего «большого» продакшна Atlantic.",
+          "genres": [
+            "AOR",
+            "арена‑рок",
+            "хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Foreigner/Inside Information/1.jpeg",
+            "img/Foreigner/Inside Information/2.jpeg",
+            "img/Foreigner/Inside Information/3.jpeg",
+            "img/Foreigner/Inside Information/4.jpeg",
+            "img/Foreigner/Inside Information/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gary-moore",
+      "name": "Gary Moore",
+      "description": "Гэри Мур — североирландский гитарист и автор. В 80‑х записывал хард‑рок/хэви‑рок с виртуозными соло; позднее сильно ушёл в блюз‑рок.",
+      "releases": [
+        {
+          "id": "gary-moore-corridors-of-power-25082-320",
+          "title": "Corridors of Power",
+          "artist": "Gary Moore",
+          "format": "LP",
+          "year": 1982,
+          "year_raw": "1982",
+          "label": "Virgin",
+          "catno": "25082-320",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: хард‑рок / хэви‑рок. *Corridors of Power* (1982) — один из ключевых ранних хард‑рок альбомов Гэри Мура; часто считается 2‑м его студийным сольным альбомом в «роковой» линии. Сильная сторона — гитарные соло и плотный рок‑саунд начала 80‑х.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Gary Moore/Corridors of Power/1.jpeg",
+            "img/Gary Moore/Corridors of Power/2.jpeg",
+            "img/Gary Moore/Corridors of Power/3.jpeg",
+            "img/Gary Moore/Corridors of Power/4.jpeg",
+            "img/Gary Moore/Corridors of Power/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "king-diamond",
+      "name": "King Diamond",
+      "description": "Датский хэви‑/хоррор‑метал проект Кинга Даймонда (экс‑Mercyful Fate). Стиль: театральный хэви‑метал с высоким вокалом и концептуальными сюжетами.",
+      "releases": [
+        {
+          "id": "king-diamond-fatal-portrait-rr-9721",
+          "title": "Fatal Portrait",
+          "artist": "King Diamond",
+          "format": "LP",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "Roadrunner",
+          "catno": "RR 9721",
+          "pressing_country": "Netherlands",
+          "notes": null,
+          "description": "Жанр: хэви‑метал / хоррор‑метал. Дебютный студийный альбом King Diamond (1986): театральная подача, высокие вокальные партии и мрачный сюжет. На виниле особенно цепляют контрасты темпа и «сценичность» аранжировок.",
+          "genres": [
+            "хэви‑метал",
+            "хоррор‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/King Diamond/Fatal Portrait/1.jpeg",
+            "img/King Diamond/Fatal Portrait/2.jpeg",
+            "img/King Diamond/Fatal Portrait/3.jpeg",
+            "img/King Diamond/Fatal Portrait/4.jpeg",
+            "img/King Diamond/Fatal Portrait/5.jpeg"
+          ]
+        }
+      ]
+    },
+    
+    {
+      "id": "meat-loaf",
+      "name": "Meat Loaf",
+      "description": "Американский рок‑певец, ассоциируется с театральным «рок‑оперным» подходом и арена‑роком. Его альбомы часто концептуальны и очень «кинематографичны».",
+      "releases": [
+        {
+          "id": "meat-loaf-bat-out-of-hell-epc-82261",
+          "title": "Bat Out of Hell",
+          "artist": "Meat Loaf",
+          "format": "LP",
+          "year": 1977,
+          "year_raw": "1977",
+          "label": "Epic",
+          "catno": "EPC 82261",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: классический рок / арена‑рок. Дебютный альбом Meat Loaf (1977) — один из самых продаваемых рок‑альбомов в истории; театральный, «рок‑оперный» размах и длинные композиции. Винил здесь — максимально «альбомный» формат, рассчитанный на цельное прослушивание.",
+          "genres": [
+            "классический рок",
+            "арена‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Meat Loaf/Bat Out of Hell/1.jpeg",
+            "img/Meat Loaf/Bat Out of Hell/2.jpeg",
+            "img/Meat Loaf/Bat Out of Hell/3.jpeg",
+            "img/Meat Loaf/Bat Out of Hell/4.jpeg",
+            "img/Meat Loaf/Bat Out of Hell/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metallica",
+      "name": "Metallica",
+      "description": "Американская группа, один из главных коллективов трэш‑метала. Жёсткие риффы, быстрый темп и агрессивная подача конца 80‑х — их визитная карточка.",
+      "releases": [
+        {
+          "id": "metallica-the-5-98-e-p-garage-days-re-revisited-888-788-1",
+          "title": "The $5.98 E.P. / Garage Days Re-Revisited",
+          "artist": "Metallica",
+          "format": "12\" EP",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Mercury",
+          "catno": "888 788-1",
+          "pressing_country": "Holland",
+          "notes": "Barcode: 0 42288 87881 0",
+          "description": "Жанр: трэш‑метал. EP Metallica (1987) с каверами — быстрый, жёсткий материал как «разрядка» между альбомами. Коллекционный релиз: ценится за энергетику и прямой «гаражный» настрой.",
+          "genres": [
+            "трэш‑метал"
+          ],
+          "type": "ep",
+          "images": [
+            "img/Metallica/The $5.98 E.P. - Garage Days Re-Revisited/1.jpeg",
+            "img/Metallica/The $5.98 E.P. - Garage Days Re-Revisited/2.jpeg",
+            "img/Metallica/The $5.98 E.P. - Garage Days Re-Revisited/3.jpeg",
+            "img/Metallica/The $5.98 E.P. - Garage Days Re-Revisited/4.jpeg",
+            "img/Metallica/The $5.98 E.P. - Garage Days Re-Revisited/5.jpeg"
+          ]
+        }
+      ]
+    },
+    
+    {
+      "id": "queen",
+      "name": "Queen",
+      "description": "Британская группа, сочетающая хард‑рок, глэм‑рок и элементы прог‑рока. Известны сложными аранжировками, многоголосием и «стадионным» размахом.",
+      "releases": [
+        {
+          "id": "queen-a-night-at-the-opera-5c-062-97176",
+          "title": "A Night at the Opera",
+          "artist": "Queen",
+          "format": "LP",
+          "year": 1975,
+          "year_raw": "1975",
+          "label": "EMI",
+          "catno": "5C 062-97176",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: прог‑рок / глэм‑рок / хард‑рок. *A Night at the Opera* (1975) — 4‑й студийный альбом Queen и один из их главных студийных проектов: многослойные аранжировки и «широкий» звук. На виниле это альбом‑витрина возможностей группы середины 70‑х.",
+          "genres": [
+            "прог‑рок",
+            "глэм‑рок",
+            "хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Queen/A Night at the Opera/1.jpeg",
+            "img/Queen/A Night at the Opera/2.jpeg",
+            "img/Queen/A Night at the Opera/3.jpeg",
+            "img/Queen/A Night at the Opera/4.jpeg",
+            "img/Queen/A Night at the Opera/5.jpeg"
+          ]
+        },
+        {
+          "id": "queen-live-killers-154-62792-3",
+          "title": "Live Killers",
+          "artist": "Queen",
+          "format": "2×LP",
+          "year": 1979,
+          "year_raw": "1979",
+          "label": "EMI",
+          "catno": "154-62792/3",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: хард‑рок / классический рок (live). *Live Killers* (1979) — двойной концертный альбом, фиксирующий Queen на пике «живой» мощи. Хорош для понимания, как студийные хиты звучат на сцене в конце 70‑х.",
+          "genres": [
+            "хард‑рок",
+            "классический рок (live)"
+          ],
+          "type": "live",
+          "images": [
+            "img/Queen/Live Killers/1.jpeg",
+            "img/Queen/Live Killers/2.jpeg",
+            "img/Queen/Live Killers/3.jpeg",
+            "img/Queen/Live Killers/4.jpeg",
+            "img/Queen/Live Killers/5.jpeg"
+          ]
+        },
+        {
+          "id": "queen-live-magic-1a-062-24-0675-1",
+          "title": "Live Magic",
+          "artist": "Queen",
+          "format": "LP, 33⅓ RPM, Stereo (DMM)",
+          "year": 1986,
+          "year_raw": "1986",
+          "label": "EMI",
+          "catno": "1A 062-24 0675 1",
+          "pressing_country": "Europe (likely Holland printed)",
+          "notes": "Barcode: 5099924067515",
+          "description": "Жанр: рок (live). *Live Magic* (1986) — концертный релиз эпохи 80‑х; часть материала часто сводилась/сокращалась под формат LP. Это «быстрый» способ получить концертный Queen середины 80‑х на виниле.",
+          "genres": [
+            "рок (live)"
+          ],
+          "type": "live",
+          "images": [
+            "img/Queen/Live Magic/1.jpeg",
+            "img/Queen/Live Magic/2.jpeg",
+            "img/Queen/Live Magic/3.jpeg",
+            "img/Queen/Live Magic/4.jpeg",
+            "img/Queen/Live Magic/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "description": "Канадское трио, важнейшее имя прогрессив‑рока/хард‑рока. Музыка строится на сложных структурах, виртуозной ритм‑секции и синтезе рока с концептуальностью.",
+      "releases": [
+        {
+          "id": "rush-2112-6302-016",
+          "title": "2112",
+          "artist": "Rush",
+          "format": "LP",
+          "year": 1976,
+          "year_raw": "1976",
+          "label": "Mercury",
+          "catno": "6302 016",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: прогрессив‑рок / хард‑рок. *2112* (1976) — 4‑й студийный альбом Rush и ключевой поворот к прог‑концепциям; большая сюита на первой стороне — визитная карточка. На виниле особенно хорошо работает как цельная история, а не набор треков.",
+          "genres": [
+            "прогрессив‑рок",
+            "хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Rush/2112/1.jpeg",
+            "img/Rush/2112/2.jpeg",
+            "img/Rush/2112/3.jpeg",
+            "img/Rush/2112/4.jpeg",
+            "img/Rush/2112/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scorpions",
+      "name": "Scorpions",
+      "description": "Немецкая рок‑группа (Ганновер). Стиль: хард‑рок/хэви‑метал с сильной мелодикой и балладами; один из самых узнаваемых европейских рок‑брендов.",
+      "releases": [
+        {
+          "id": "scorpions-lovedrive-5c-062-045-275",
+          "title": "Lovedrive",
+          "artist": "Scorpions",
+          "format": "LP",
+          "year": 1979,
+          "year_raw": "1979",
+          "label": "EMI",
+          "catno": "5C-062-045-275",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: хард‑рок / хэви‑метал. *Lovedrive* (1979) — 6‑й студийный альбом Scorpions и переход к их «классической формуле»: мощные хард‑рок треки плюс мелодичные баллады. Часто называют одной из вершин ранней дискографии.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Scorpions/Lovedrive/1.jpeg",
+            "img/Scorpions/Lovedrive/2.jpeg",
+            "img/Scorpions/Lovedrive/3.jpeg",
+            "img/Scorpions/Lovedrive/4.jpeg",
+            "img/Scorpions/Lovedrive/5.jpeg"
+          ]
+        },
+        {
+          "id": "scorpions-animal-magnetism-11-038-157-54-41-11-238-157-54-44",
+          "title": "Animal Magnetism",
+          "artist": "Scorpions",
+          "format": "LP",
+          "year": 1980,
+          "year_raw": "1980",
+          "label": "Fame / Harvest / EMI Electrola",
+          "catno": "11.038 157 54-41 (11.238 157 54-44)",
+          "pressing_country": "Germany",
+          "notes": null,
+          "description": "Жанр: хард‑рок / хэви‑метал. *Animal Magnetism* (1980) — студийный альбом раннего «классического» периода Scorpions, между *Lovedrive* и *Blackout*. Более тёмная атмосфера и плотные риффы — хороший пример, как группа «утяжелялась» на рубеже десятилетий.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Scorpions/Animal Magnetism/1.jpeg",
+            "img/Scorpions/Animal Magnetism/2.jpeg",
+            "img/Scorpions/Animal Magnetism/3.jpeg",
+            "img/Scorpions/Animal Magnetism/4.jpeg",
+            "img/Scorpions/Animal Magnetism/5.jpeg"
+          ]
+        },
+        
+        {
+          "id": "scorpions-3-songs-maxi-single-no-one-like-you-the-zoo-big-city-nights-1ck0602644",
+          "title": "3 Songs Maxi Single: No One Like You / The Zoo / Big City Nights",
+          "artist": "Scorpions",
+          "format": "12\" Maxi (уточнить)",
+          "year": null,
+          "year_raw": null,
+          "label": "EMI / Harvest",
+          "catno": "1CK06026440 (неполный)",
+          "pressing_country": null,
+          "notes": null,
+          "description": "Жанр: хард‑рок / хэви‑метал. Макси‑сингл с тремя известными треками Scorpions; без года/полного catno в карточке трудно указать конкретную серию издания. Как коллекционный 12\" обычно интересен версиями/нарезкой под сингловый формат.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw",
+            "pressing_country"
+          ],
+          "type": "maxi",
+          "images": [
+            "img/Scorpions/3 Songs Maxi/1.jpeg",
+            "img/Scorpions/3 Songs Maxi/2.jpeg",
+            "img/Scorpions/3 Songs Maxi Single - No One Like You - The Zoo - Big City Nights/3.jpeg",
+            "img/Scorpions/3 Songs Maxi Single - No One Like You - The Zoo - Big City Nights/4.jpeg",
+            "img/Scorpions/3 Songs Maxi Single - No One Like You - The Zoo - Big City Nights/5.jpeg"
+          ]
+        },
+        {
+          "id": "scorpions-gold-ballads-032z2603361",
+          "title": "Gold Ballads",
+          "artist": "Scorpions",
+          "format": "LP",
+          "year": null,
+          "year_raw": null,
+          "label": "Harvest",
+          "catno": "032Z2603361",
+          "pressing_country": "Holland",
+          "notes": "Barcode: 509992626033617",
+          "description": "Жанр: рок‑баллады / хард‑рок (сборник). По названию это сборник баллад Scorpions; точный трек‑лист и концепцию лучше подтвердить по обложке конкретного прессинга (Harvest, 032Z2603361).",
+          "genres": [
+            "рок‑баллады",
+            "хард‑рок (сборник)"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw"
+          ],
+          "type": "compilation",
+          "images": [
+            "img/Scorpions/Gold Ballads/1.jpeg",
+            "img/Scorpions/Gold Ballads/2.jpeg",
+            "img/Scorpions/Gold Ballads/3.jpeg",
+            "img/Scorpions/Gold Ballads/4.jpeg",
+            "img/Scorpions/Gold Ballads/5.jpeg"
+          ]
+        },
+        {
+          "id": "scorpions-love-at-first-sting-1c0564-240-0071-1c264-240-0074",
+          "title": "Love At First Sting",
+          "artist": "Scorpions",
+          "format": "LP",
+          "year": null,
+          "year_raw": null,
+          "label": "EMI",
+          "catno": "1C0564 240 0071 (1C264 240 0074)",
+          "pressing_country": "Germany",
+          "notes": "Barcode: 5099924000037",
+          "description": "Жанр: хард‑рок / хэви‑метал. *Love at First Sting* (1984) — 9‑й студийный альбом Scorpions и один из главных коммерческих пиков группы. Здесь концентрат хитов и «полированный» звук середины 80‑х, где тяжесть сочетается с сильной мелодикой.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw"
+          ],
+          "type": "album",
+          "images": [
+            "img/Scorpions/Love At First Sting/1.jpeg",
+            "img/Scorpions/Love At First Sting/2.jpeg",
+            "img/Scorpions/Love At First Sting/3.jpeg",
+            "img/Scorpions/Love At First Sting/4.jpeg",
+            "img/Scorpions/Love At First Sting/5.jpeg"
+          ]
+        }
+      ]
+    },      
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "description": "Норвежская хард‑рок/глэм‑метал группа 80‑х. Стиль: мелодичный хард‑рок с «стадионными» припевами и яркими гитарными партиями.",
+      "releases": [
+        {
+          "id": "tnt-knights-of-the-new-thunder-814-496-1",
+          "title": "Knights of the New Thunder",
+          "artist": "TNT",
+          "format": "LP",
+          "year": 1984,
+          "year_raw": "1984",
+          "label": "Vertigo/Phonogram",
+          "catno": "814 496-1",
+          "pressing_country": "Europe",
+          "notes": null,
+          "description": "Жанр: хард‑рок / глэм‑метал. *Knights of the New Thunder* (1984) — один из ранних ключевых альбомов TNT: мелодичные припевы, яркие гитары и «европейская» школа хард‑рока.",
+          "genres": [
+            "хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/TNT/Knights of the New Thunder/1.jpeg",
+            "img/TNT/Knights of the New Thunder/2.jpeg",
+            "img/TNT/Knights of the New Thunder/3.jpeg",
+            "img/TNT/Knights of the New Thunder/4.jpeg",
+            "img/TNT/Knights of the New Thunder/5.jpeg"
+          ]
+        },
+        {
+          "id": "tnt-tell-no-tales-830-990-1",
+          "title": "Tell No Tales",
+          "artist": "TNT",
+          "format": "LP",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Phonogram",
+          "catno": "830 990-1",
+          "pressing_country": "Netherlands",
+          "notes": null,
+          "description": "Жанр: хард‑рок / глэм‑метал. *Tell No Tales* (1987) — альбом «зрелого» периода TNT с более гладким продакшном и хитовой подачей. Хороший представитель европейского мелодичного хард‑рока 80‑х.",
+          "genres": [
+            "хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/TNT/Tell No Tales/1.jpeg",
+            "img/TNT/Tell No Tales/2.jpeg",
+            "img/TNT/Tell No Tales/3.jpeg",
+            "img/TNT/Tell No Tales/4.jpeg",
+            "img/TNT/Tell No Tales/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twisted-sister",
+      "name": "Twisted Sister",
+      "description": "Американская группа, яркий представитель глэм‑метала/хард‑рока 80‑х с провокационным имиджем и очень запоминающимися припевами.",
+      "releases": [
+        {
+          "id": "twisted-sister-under-the-blade-rr-99646",
+          "title": "Under the Blade",
+          "artist": "Twisted Sister",
+          "format": "LP",
+          "year": 1982,
+          "year_raw": "1982",
+          "label": "Roadrunner",
+          "catno": "RR 99646",
+          "pressing_country": "Netherlands",
+          "notes": null,
+          "description": "Жанр: хэви‑метал / хард‑рок. Дебютный альбом Twisted Sister (1982): более сырой и тяжёлый по сравнению с поздней «MTV‑версией» группы.",
+          "genres": [
+            "хэви‑метал",
+            "хард‑рок"
+          ],
+          "type": "album",
+          "images": [
+            "img/Twisted Sister/Under the Blade/1.jpeg",
+            "img/Twisted Sister/Under the Blade/2.jpeg",
+            "img/Twisted Sister/Under the Blade/3.jpeg",
+            "img/Twisted Sister/Under the Blade/4.jpeg",
+            "img/Twisted Sister/Under the Blade/5.jpeg"
+          ]
+        },
+        {
+          "id": "twisted-sister-i-am-me-a9854t",
+          "title": "I Am Me",
+          "artist": "Twisted Sister",
+          "format": "12\" Single",
+          "year": 1984,
+          "year_raw": "1984",
+          "label": "Atlantic",
+          "catno": "A9854T",
+          "pressing_country": "UK",
+          "notes": null,
+          "description": "Жанр: хард‑рок (single/maxi). Сингл 1984 года; коллекционный 12\" формат часто включает версии/би‑сайды и отличается сведением от альбомного варианта.",
+          "genres": [
+            "хард‑рок (single",
+            "maxi)"
+          ],
+          "type": "single",
+          "images": [
+            "img/Twisted Sister/I Am Me/1.jpeg",
+            "img/Twisted Sister/I Am Me/2.jpeg",
+            "img/Twisted Sister/I Am Me/3.jpeg",
+            "img/Twisted Sister/I Am Me/4.jpeg",
+            "img/Twisted Sister/I Am Me/5.jpeg"
+          ]
+        },
+        {
+          "id": "twisted-sister-stay-hungry-781-586-1",
+          "title": "Stay Hungry",
+          "artist": "Twisted Sister",
+          "format": "LP",
+          "year": 1984,
+          "year_raw": "1984",
+          "label": "Atlantic",
+          "catno": "781 586-1",
+          "pressing_country": "USA",
+          "notes": null,
+          "description": "Жанр: хард‑рок / глэм‑метал. *Stay Hungry* (1984) — самый известный альбом Twisted Sister и их коммерческий пик. На виниле это концентрат «громкого» стадионного хард‑рока с хитами.",
+          "genres": [
+            "хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Twisted Sister/Stay Hungry/1.jpeg",
+            "img/Twisted Sister/Stay Hungry/2.jpeg",
+            "img/Twisted Sister/Stay Hungry/3.jpeg",
+            "img/Twisted Sister/Stay Hungry/4.jpeg",
+            "img/Twisted Sister/Stay Hungry/5.jpeg"
+          ]
+        },
+        {
+          "id": "twisted-sister-come-out-and-play-81275-1",
+          "title": "Come Out and Play",
+          "artist": "Twisted Sister",
+          "format": "LP",
+          "year": 1985,
+          "year_raw": "1985",
+          "label": "Atlantic",
+          "catno": "81275-1",
+          "pressing_country": "USA",
+          "notes": null,
+          "description": "Жанр: хард‑рок / глэм‑метал. *Come Out and Play* (1985) — студийный альбом после большого успеха *Stay Hungry*: более полированный звук и ориентир на MTV‑эстетику 80‑х.",
+          "genres": [
+            "хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Twisted Sister/Come Out and Play/1.jpeg",
+            "img/Twisted Sister/Come Out and Play/2.jpeg",
+            "img/Twisted Sister/Come Out and Play/3.jpeg",
+            "img/Twisted Sister/Come Out and Play/4.jpeg",
+            "img/Twisted Sister/Come Out and Play/5.jpeg"
+          ]
+        }
+      ]
+    },
+    
+    {
+      "id": "white-lion",
+      "name": "White Lion",
+      "description": "Американо‑датская группа, связанная с мелодичным хард‑роком/глэм‑металом конца 80‑х. Отличительные черты — мелодика и гитарная работа Вито Братты.",
+      "releases": [
+        {
+          "id": "white-lion-pride-781-948-1",
+          "title": "Pride",
+          "artist": "White Lion",
+          "format": "LP",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "Atlantic",
+          "catno": "781 948-1",
+          "pressing_country": "Europe",
+          "notes": "Barcode: 075678194818",
+          "description": "Жанр: мелодичный хард‑рок / глэм‑метал. *Pride* (1987) — главный альбом White Lion: мелодичные хиты и сильная гитарная работа. Хорош как «визитка» глэм‑метала конца 80‑х на виниле.",
+          "genres": [
+            "мелодичный хард‑рок",
+            "глэм‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/White Lion/Pride/1.jpeg",
+            "img/White Lion/Pride/2.jpeg",
+            "img/White Lion/Pride/3.jpeg",
+            "img/White Lion/Pride/4.jpeg",
+            "img/White Lion/Pride/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whitesnake",
+      "name": "Whitesnake",
+      "description": "Британская группа, прошедшая путь от блюз‑рока к глянцевому мелодичному хард‑року 80‑х. Сильные баллады и «стадионный» звук.",
+      "releases": [
+        {
+          "id": "whitesnake-is-this-love-k0602018486",
+          "title": "Is This Love",
+          "artist": "Whitesnake",
+          "format": "7\"/12\" (уточнить)",
+          "year": 1987,
+          "year_raw": "1987",
+          "label": "EMI",
+          "catno": "K0602018486",
+          "pressing_country": "Holland",
+          "notes": null,
+          "description": "Жанр: мелодичный хард‑рок (single). Сингл *Is This Love* (1987) относится к эпохе альбома *Whitesnake*/*1987*: глянцевый продакшн и балладная подача. Формат 7\"/12\" в карточке не уточнён.",
+          "genres": [
+            "мелодичный хард‑рок (single)"
+          ],
+          "type": "single",
+          "images": [
+            "img/Whitesnake/Is This Love/1.jpeg",
+            "img/Whitesnake/Is This Love/2.jpeg",
+            "img/Whitesnake/Is This Love/3.jpeg",
+            "img/Whitesnake/Is This Love/4.jpeg",
+            "img/Whitesnake/Is This Love/5.jpeg"
+          ]
+        },
+        {
+          "id": "whitesnake-ws-surface-albums-us-1-hit",
+          "title": "WS Surface Albums US #1 Hit",
+          "artist": "Whitesnake",
+          "format": "LP/compilation? (уточнить)",
+          "year": null,
+          "year_raw": null,
+          "label": null,
+          "catno": null,
+          "pressing_country": null,
+          "notes": null,
+          "description": "Релиз требует уточнения: похоже на компиляцию/промо‑сборник, но без года/лейбла/catno нельзя корректно описать и подтвердить статус издания.",
+          "genres": [],
+          "needs_clarification": true,
+          "missing_fields": [
+            "year_raw",
+            "label",
+            "catno",
+            "pressing_country"
+          ],
+          "type": "compilation",
+          "images": [
+            "img/Whitesnake/WS/1.jpeg",
+            "img/Whitesnake/WS/2.jpeg",
+            "img/Whitesnake/WS/3.jpeg",
+            "img/Whitesnake/WS/4.jpeg",
+            "img/Whitesnake/WS/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y-t",
+      "name": "Y&T",
+      "description": "Американская хард‑рок/хэви‑метал группа. Стиль: классический хард‑рок с жёсткими риффами и мелодичными припевами, характерный для начала 80‑х.",
+      "releases": [
+        {
+          "id": "y-t-black-tiger-lp-394910-1-lse-04-85",
+          "title": "Black Tiger",
+          "artist": "Y&T",
+          "format": "LP",
+          "year": 1982,
+          "year_raw": "1982",
+          "label": "A&M",
+          "catno": "LP 394910-1 (LSE 04 85)",
+          "pressing_country": "West Germany",
+          "notes": null,
+          "description": "Жанр: хард‑рок / хэви‑метал. *Black Tiger* (1982) — один из самых узнаваемых альбомов Y&T: крепкий американский хард‑рок с металлическим оттенком и сильными гитарными партиями.",
+          "genres": [
+            "хард‑рок",
+            "хэви‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Y&T/Black Tiger/1.jpeg",
+            "img/Y&T/Black Tiger/2.jpeg",
+            "img/Y&T/Black Tiger/3.jpeg",
+            "img/Y&T/Black Tiger/4.jpeg",
+            "img/Y&T/Black Tiger/5.jpeg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yngwie-malmsteen-s-rising-force",
+      "name": "Yngwie Malmsteen's Rising Force",
+      "description": "Проект шведского гитариста Ингви Мальмстина. Стиль: неоклассический хэви‑метал (shred) — быстрые пассажи, барочная мелодика, виртуозные соло.",
+      "releases": [
+        {
+          "id": "yngwie-malmsteen-s-rising-force-odyssey-835-451-1",
+          "title": "Odyssey",
+          "artist": "Yngwie Malmsteen's Rising Force",
+          "format": "LP",
+          "year": 1988,
+          "year_raw": "1988",
+          "label": "Polydor",
+          "catno": "835 451-1",
+          "pressing_country": "Europe",
+          "notes": null,
+          "description": "Жанр: неоклассический хэви‑метал. *Odyssey* (1988) — один из наиболее «мелодичных» и продакшн‑ориентированных альбомов Мальмстина 80‑х: много виртуозных соло и неоклассических ходов в рамках хард‑рок/метал структуры.",
+          "genres": [
+            "неоклассический хэви‑метал"
+          ],
+          "type": "album",
+          "images": [
+            "img/Yngwie/Odyssey/1.jpeg",
+            "img/Yngwie/Odyssey/2.jpeg",
+            "img/Yngwie/Odyssey/3.jpeg",
+            "img/Yngwie/Odyssey/4.jpeg",
+            "img/Yngwie/Odyssey/5.jpeg"
+          ]
+        }
+      ]
+    }
+  ]
+}
