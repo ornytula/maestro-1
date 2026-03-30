@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maestro Records — элитный виниловый бутик, клубный доступ, пятничный аукцион и подарочные издания." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <title>MAESTRO — Каталог</title>
+</head>
+<body data-page="catalog">
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-top">Audio Boutique &amp; Production</span>
+        <span class="brand-bottom">MAESTRO</span>
+      </span>
+    </a>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Открыть поиск">
+        <span class="icon search-icon"></span>
+        <span class="label">Search</span>
+      </button>
+
+      <button class="icon-btn" id="cartToggle" aria-label="Открыть корзину">
+        <span class="icon cart-icon"></span>
+        <span class="label">Cart</span>
+      </button>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Переключить тему">
+        <span class="icon theme-icon"></span>
+        <span class="label">Theme</span>
+      </button>
+
+      <button class="icon-btn burger-btn" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="label">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-backdrop" id="menuBackdrop"></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-title">Vinyl navigation</div>
+    <button class="drawer-close" id="drawerClose" aria-label="Закрыть меню">×</button>
+  </div>
+  <div class="drawer-scroll">
+    <ul class="disc-list">
+      <li class="disc-item" style="--delay:70ms">
+        <a class="disc-link" href="index.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 01</span>
+            <span class="disc-title">Главная</span>
+            <span class="disc-sub">Иммерсивная витрина, история бренда и новые поступления.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:120ms">
+        <a class="disc-link" href="about.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 02</span>
+            <span class="disc-title">О нас</span>
+            <span class="disc-sub">История бутика, эстетика любви и коллекционирования.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:170ms">
+        <a class="disc-link" href="catalog.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 03</span>
+            <span class="disc-title">Каталог</span>
+            <span class="disc-sub">Винил, CD и подарочные издания с переходом в карточку релиза.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:220ms">
+        <a class="disc-link" href="services.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 04</span>
+            <span class="disc-title">Услуги</span>
+            <span class="disc-sub">Gift editions, private sets, подбор коллекции и консультации.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:270ms">
+        <a class="disc-link" href="auction.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 05</span>
+            <span class="disc-title">Аукцион</span>
+            <span class="disc-sub">Пятничный private auction и редкие архивные лоты.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:320ms">
+        <a class="disc-link" href="catalogs.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 06</span>
+            <span class="disc-title">Каталоги</span>
+            <span class="disc-sub">Закрытые книги релизов и доступ по клубным правам.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:370ms">
+        <a class="disc-link" href="club.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 07</span>
+            <span class="disc-title">Клуб MAESTRO</span>
+            <span class="disc-sub">Точки доступа, кабинет клиента и закрытые возможности.</span>
+          </span>
+        </a>
+      </li>
+      <li class="disc-item" style="--delay:420ms">
+        <a class="disc-link" href="contacts.html">
+          <span class="vinyl"></span>
+          <span class="disc-copy">
+            <span class="disc-kicker">Section 08</span>
+            <span class="disc-title">Контакты</span>
+            <span class="disc-sub">Telegram, WhatsApp, персональный менеджер и бронирование.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+    <div class="drawer-footer">
+      <div class="footer-chip">Silver &amp; gloss</div>
+      <div class="footer-chip">Friday auction</div>
+      <div class="footer-chip">Member access</div>
+      <div class="footer-chip">Baroque elite</div>
+    </div>
+  </div>
+</aside>
+
+<div class="search-panel" id="searchPanel">
+  <div class="search-box">
+    <input type="text" id="globalSearchInput" placeholder="Поиск по каталогу, артисту, жанру...">
+  </div>
+</div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-title">Корзина</div>
+    <button class="drawer-close" id="cartClose" aria-label="Закрыть корзину">×</button>
+  </div>
+  <div class="drawer-scroll cart-scroll">
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-meta">
+      <div class="cart-note">Онлайн-оплаты нет. Заказ передается менеджеру через WhatsApp или Telegram.</div>
+      <div class="cart-actions">
+        <a class="action-pill action-pill--whatsapp" id="cartWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="action-pill action-pill--telegram" id="cartTelegram" href="#" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <div id="cartAccountAction"></div>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <section class="catalog-hero">
+    <div class="hero-media">
+      <img src="assets/story/catalog-noir.png" alt="Каталог">
+    </div>
+    <div class="hero-copy">
+      <div class="eyebrow">Каталог</div>
+      <h1 class="hero-title">
+        <span class="line silver">Archive</span>
+        <span class="line red-gloss">Vinyl Catalog</span>
+      </h1>
+      <p class="hero-lead">
+        MVP-презентация каталога: статические карточки релизов, встроенные прямо в HTML для быстрого показа сайта без подключения JSON-рендера.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="page-shell">
+      <div class="eyebrow">Фильтрация</div>
+      <h2 class="section-title reveal-up">
+        <span class="silver">Curated</span> <span class="red-gloss">Selection</span>
+      </h2>
+
+      <div class="search-row reveal-fade">
+        <input id="catalogSearch" type="text" placeholder="Поиск по артисту, альбому, жанру">
+        <select id="catalogSort">
+          <option value="title">Сортировка: название</option>
+          <option value="artist">Сортировка: артист</option>
+          <option value="year-desc">Сначала новые</option>
+        </select>
+      </div>
+
+      <div class="catalog-grid">
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=ac-dc-blow-up-your-video-781-828-1-uk-wx-144-france-we-381">
+            <img src="assets/img/scene-01-shop.png" alt="AC/DC — Blow Up Your Video">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1988 • Germany</div>
+            <h3 class="catalog-card__artist">AC/DC</h3>
+            <p class="catalog-card__title">Blow Up Your Video</p>
+            <p class="catalog-card__label">Atlantic • 781 828-1</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=ac-dc-blow-up-your-video-781-828-1-uk-wx-144-france-we-381">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=ace-frehley-s-comet-frehley-s-comet-781-749-1-france-we-381">
+            <img src="assets/img/scene-02-bar.png" alt="Ace Frehley’s Comet — Frehley’s Comet">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1987 • Europe</div>
+            <h3 class="catalog-card__artist">Ace Frehley’s Comet</h3>
+            <p class="catalog-card__title">Frehley’s Comet</p>
+            <p class="catalog-card__label">Megaforce / Atlantic • 781 749-1</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=ace-frehley-s-comet-frehley-s-comet-781-749-1-france-we-381">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=bon-jovi-livin-on-a-prayer-888-118-1">
+            <img src="assets/img/scene-03-song.png" alt="Bon Jovi — Livin' on a Prayer">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">12&quot; Maxi • 1986 • Netherlands</div>
+            <h3 class="catalog-card__artist">Bon Jovi</h3>
+            <p class="catalog-card__title">Livin' on a Prayer</p>
+            <p class="catalog-card__label">Mercury • 888 118-1</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=bon-jovi-livin-on-a-prayer-888-118-1">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=bon-jovi-never-say-goodbye-888-806-1">
+            <img src="assets/img/scene-04-plan.png" alt="Bon Jovi — Never Say Goodbye">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">12&quot; EP • 1986 • Holland</div>
+            <h3 class="catalog-card__artist">Bon Jovi</h3>
+            <p class="catalog-card__title">Never Say Goodbye</p>
+            <p class="catalog-card__label">Mercury • 888 806-1</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=bon-jovi-never-say-goodbye-888-806-1">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=def-leppard-pour-some-sugar-on-me-lepx-2">
+            <img src="assets/img/scene-07-wedding.png" alt="Def Leppard — Pour Some Sugar On Me">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">Single • 1987 • UK</div>
+            <h3 class="catalog-card__artist">Def Leppard</h3>
+            <p class="catalog-card__title">Pour Some Sugar On Me</p>
+            <p class="catalog-card__label">Bludgeon Riffola • LEPX 2</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=def-leppard-pour-some-sugar-on-me-lepx-2">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=dio-intermission-830-949-1">
+            <img src="assets/img/scene-01-shop.png" alt="Dio — Intermission">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1986 • Netherlands</div>
+            <h3 class="catalog-card__artist">Dio</h3>
+            <p class="catalog-card__title">Intermission</p>
+            <p class="catalog-card__label">Vertigo / PolyGram • 830 949-1</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=dio-intermission-830-949-1">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=europe-europe-epc-26385">
+            <img src="assets/img/scene-03-song.png" alt="Europe — Europe">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1983 • Holland</div>
+            <h3 class="catalog-card__artist">Europe</h3>
+            <p class="catalog-card__title">Europe</p>
+            <p class="catalog-card__label">Epic • EPC 26385</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=europe-europe-epc-26385">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=gary-moore-corridors-of-power-25082-320">
+            <img src="assets/img/scene-06-proposal.png" alt="Gary Moore — Corridors of Power">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1982 • Holland</div>
+            <h3 class="catalog-card__artist">Gary Moore</h3>
+            <p class="catalog-card__title">Corridors of Power</p>
+            <p class="catalog-card__label">Virgin • 25082-320</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=gary-moore-corridors-of-power-25082-320">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=queen-a-night-at-the-opera-5c-062-97176">
+            <img src="assets/img/scene-03-song.png" alt="Queen — A Night at the Opera">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1975 • Holland</div>
+            <h3 class="catalog-card__artist">Queen</h3>
+            <p class="catalog-card__title">A Night at the Opera</p>
+            <p class="catalog-card__label">EMI • 5C 062-97176</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=queen-a-night-at-the-opera-5c-062-97176">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <a class="catalog-card__media" href="product.html?id=rush-2112-6302-016">
+            <img src="assets/img/scene-06-proposal.png" alt="Rush — 2112">
+          </a>
+          <div class="catalog-card__body">
+            <div class="catalog-card__meta">LP • 1976 • Holland</div>
+            <h3 class="catalog-card__artist">Rush</h3>
+            <p class="catalog-card__title">2112</p>
+            <p class="catalog-card__label">Mercury • 6302 016</p>
+            <div class="catalog-card__actions">
+              <a class="action-pill" href="product.html?id=rush-2112-6302-016">Подробнее</a>
+              <button class="action-pill action-pill--ghost" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="page-shell footer-grid">
+    <div>
+      <div class="footer-kicker">Audio Boutique &amp; Production</div>
+      <div class="footer-brand">MAESTRO</div>
+      <p class="footer-copy">Чёрно-белая витрина редких релизов, барочный минимализм, пятничный private auction, клуб доступа и персональный заказ через Telegram / WhatsApp.</p>
+    </div>
+    <div class="footer-links">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги</a>
+      <a href="auction.html">Аукцион</a>
+      <a href="catalogs.html">Каталоги</a>
+      <a href="club.html">Клуб</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

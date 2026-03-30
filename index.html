@@ -1,0 +1,161 @@
+
+<!doctype html><html lang="ru"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Maestro Records — элитный виниловый бутик, клубный доступ, пятничный аукцион и подарочные издания." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<title>Maestro Records — Главная</title></head><body data-page="home">
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <span class="brand-top">Audio Boutique & Production</span>
+        <span class="brand-bottom">MAESTRO</span>
+      </span>
+    </a>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Открыть поиск">
+        <span class="icon search-icon"></span>
+        <span class="label">Search</span>
+      </button>
+
+      <button class="icon-btn" id="cartToggle" aria-label="Открыть корзину">
+        <span class="icon cart-icon"></span>
+        <span class="label">Cart</span>
+      </button>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Переключить тему">
+        <span class="icon theme-icon"></span>
+        <span class="label">Theme</span>
+      </button>
+
+      <button class="icon-btn burger-btn" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="label">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-backdrop" id="menuBackdrop"></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-title">Vinyl navigation</div>
+    <button class="drawer-close" id="drawerClose" aria-label="Закрыть меню">×</button>
+  </div>
+  <div class="drawer-scroll">
+    <ul class="disc-list">
+      <li class="disc-item" style="--delay:70ms"><a class="disc-link" href="index.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 01</span><span class="disc-title">Главная</span><span class="disc-sub">Иммерсивная витрина, история бренда и новые поступления.</span></span></a></li>
+      <li class="disc-item" style="--delay:120ms"><a class="disc-link" href="about.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 02</span><span class="disc-title">О нас</span><span class="disc-sub">История бутика, эстетика любви и коллекционирования.</span></span></a></li>
+      <li class="disc-item" style="--delay:170ms"><a class="disc-link" href="catalog.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 03</span><span class="disc-title">Каталог</span><span class="disc-sub">Винил, CD и подарочные издания с переходом в карточку релиза.</span></span></a></li>
+      <li class="disc-item" style="--delay:220ms"><a class="disc-link" href="services.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 04</span><span class="disc-title">Услуги</span><span class="disc-sub">Gift editions, private sets, подбор коллекции и консультации.</span></span></a></li>
+      <li class="disc-item" style="--delay:270ms"><a class="disc-link" href="auction.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 05</span><span class="disc-title">Аукцион</span><span class="disc-sub">Пятничный private auction и редкие архивные лоты.</span></span></a></li>
+      <li class="disc-item" style="--delay:320ms"><a class="disc-link" href="catalogs.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 06</span><span class="disc-title">Каталоги</span><span class="disc-sub">Закрытые книги релизов и доступ по клубным правам.</span></span></a></li>
+      <li class="disc-item" style="--delay:370ms"><a class="disc-link" href="club.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 07</span><span class="disc-title">Клуб MAESTRO</span><span class="disc-sub">Точки доступа, кабинет клиента и закрытые возможности.</span></span></a></li>
+      <li class="disc-item" style="--delay:420ms"><a class="disc-link" href="contacts.html"><span class="vinyl"></span><span class="disc-copy"><span class="disc-kicker">Section 08</span><span class="disc-title">Контакты</span><span class="disc-sub">Telegram, WhatsApp, персональный менеджер и бронирование.</span></span></a></li>
+    </ul>
+    <div class="drawer-footer">
+      <div class="footer-chip">Silver & gloss</div>
+      <div class="footer-chip">Friday auction</div>
+      <div class="footer-chip">Member access</div>
+      <div class="footer-chip">Baroque elite</div>
+    </div>
+  </div>
+</aside>
+
+<div class="search-panel" id="searchPanel">
+  <div class="search-box"><input type="text" id="globalSearchInput" placeholder="Поиск по каталогу, артисту, жанру..."></div>
+</div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div class="drawer-title">Корзина</div>
+    <button class="drawer-close" id="cartClose" aria-label="Закрыть корзину">×</button>
+  </div>
+  <div class="drawer-scroll cart-scroll">
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-meta">
+      <div class="cart-note">Онлайн-оплаты нет. Заказ передается менеджеру через WhatsApp или Telegram.</div>
+      <div class="cart-actions">
+        <a class="action-pill action-pill--whatsapp" id="cartWhatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="action-pill action-pill--telegram" id="cartTelegram" href="#" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <div id="cartAccountAction"></div>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <section class="hero-block">
+    <div class="hero-media"><img src="assets/story/home-hero.png" alt="MAESTRO hero" class="parallax" data-speed="-120"></div>
+    <div class="hero-copy">
+      <div class="eyebrow reveal-fade">Audio Boutique & Production</div>
+      <h1 class="hero-title"><span class="line silver">MAESTRO</span><span class="line red-gloss">Audio Boutique & Production</span></h1>
+      <p class="hero-lead reveal-up">Чёрно-белая глянцевая витрина элитного винилового магазина. Серебро, вишнёвый металлик, барочная элегантность и иммерсивный скролл, через который проходит история любви, музыки и редких релизов.</p>
+      <div class="hero-actions reveal-up"><a class="btn btn-primary" href="catalog.html">Открыть каталог</a><a class="btn btn-silver" href="about.html">История магазина</a></div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="page-shell section-grid">
+      <div class="section-copy reveal-up">
+        <div class="eyebrow">О концепции</div>
+        <h2 class="section-title"><span class="silver">Audio Boutique & Production</span><br><span class="red-gloss">MAESTRO</span></h2>
+        <p class="section-text">MAESTRO — это не маркетплейс, а сценическая витрина. Здесь редкий винил, подарочные издания, закрытые каталоги и приватный аукцион подаются как музейно-барочное событие: крупные блоки, глубокий чёрный фон, серебряный блеск и вишнёвый глянец.</p>
+        <div class="metrics"><div class="metric"><div class="n red-gloss">08</div><div class="t">страниц витрины</div></div><div class="metric"><div class="n silver">03</div><div class="t">закрытые зоны доступа</div></div><div class="metric"><div class="n red-gloss">24/7</div><div class="t">персональный менеджер</div></div></div>
+      </div>
+      <div class="section-media reveal-fade"><img src="assets/story/about-door.png" alt="История любви"></div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="page-shell">
+      <div class="eyebrow">Новые поступления</div>
+      <h2 class="section-title reveal-up"><span class="silver">Glossy</span> <span class="red-gloss">New Arrivals</span></h2>
+      <div class="slider-wrap reveal-fade">
+        <article class="slide active"><div class="slide-media"><img src="assets/story/catalog-classical.png" alt="Classical selection"></div><div class="slide-copy"><div class="slide-meta">Classical Selection • curated</div><h3 class="slide-title"><span class="silver">Classical</span><br><span class="red-gloss">Selection</span></h3><p class="slide-text">Классическая витрина с крупной типографикой, глубоким светом и акцентом на коллекционные издания. Один слайд — один визуальный жест, как афиша камерного вечера.</p><div class="page-actions"><a class="btn btn-silver" href="catalog.html">Смотреть каталог</a></div><div class="slider-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div></div></article>
+        <article class="slide"><div class="slide-media"><img src="assets/story/catalog-noir.png" alt="Noir Romance Pressings"></div><div class="slide-copy"><div class="slide-meta">Noir Romance Pressings</div><h3 class="slide-title"><span class="silver">Noir</span><br><span class="red-gloss">Romance</span></h3><p class="slide-text">Редкие и атмосферные прессинги для вечерних прослушиваний. Витрина строится не вокруг количества, а вокруг ощущения роскошной сцены и утончённой подачи.</p><div class="page-actions"><a class="btn btn-primary" href="catalogs.html">Закрытые каталоги</a></div><div class="slider-dots"><span class="dot"></span><span class="dot active"></span><span class="dot"></span></div></div></article>
+        <article class="slide"><div class="slide-media"><img src="assets/story/catalog-live.png" alt="Live session"></div><div class="slide-copy"><div class="slide-meta">Live Session Records</div><h3 class="slide-title"><span class="silver">Live</span><br><span class="red-gloss">Session</span></h3><p class="slide-text">Концертные и клубные релизы с живой динамикой. Скролл на странице ведёт как постановка: сначала силуэт, затем блеск, затем текст и только потом действие.</p><div class="page-actions"><a class="btn btn-silver" href="auction.html">Пятничный аукцион</a></div><div class="slider-dots"><span class="dot"></span><span class="dot"></span><span class="dot active"></span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="page-shell section-grid reverse">
+      <div class="section-media reveal-fade"><img src="assets/story/home-auction.png" alt="Private auction"></div>
+      <div class="section-copy reveal-up">
+        <div class="eyebrow">Private Friday Auction</div>
+        <h2 class="section-title"><span class="silver">Archive</span><br><span class="red-gloss">Rare Lots</span></h2>
+        <p class="section-text">По пятницам открывается приватный аукцион. В течение недели собираются заявки, клубные участники получают подтверждение, а в вечер торгов редкие лоты разыгрываются в закрытом формате с персональным сопровождением менеджера.</p>
+        <div class="page-actions"><a class="btn btn-primary" href="auction.html">Страница аукциона</a><a class="btn btn-silver" href="club.html">Клубный доступ</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="page-shell footer-grid">
+    <div>
+      <div class="footer-kicker">Audio Boutique & Production</div>
+      <div class="footer-brand">MAESTRO</div>
+      <p class="footer-copy">Чёрно-белая витрина редких релизов, барочный минимализм, пятничный private auction, клуб доступа и персональный заказ через Telegram / WhatsApp.</p>
+    </div>
+    <div class="footer-links">
+      <a href="catalog.html">Каталог</a>
+      <a href="services.html">Услуги</a>
+      <a href="auction.html">Аукцион</a>
+      <a href="catalogs.html">Каталоги</a>
+      <a href="club.html">Клуб</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script></body></html>
